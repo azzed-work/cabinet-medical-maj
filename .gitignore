@@ -1,0 +1,7 @@
+# Seulement le programme et sa signature
+*
+!.gitignore
+!.gitattributes
+!README.md
+!version.txt
+!CabinetMedical-*.exe
