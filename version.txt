@@ -1,0 +1,2 @@
+aa8d4c17618a8ba0173d25e661bae4cac23a7f700bac08b4dce737f322670f1473b4f25c2c71f27227a6f3bb2d5e5732aa2ae19a92627afbf4299fad0d60e608
+{"version":"0.2.0","date":"2026-12-31","notes":"Import direct des bases Access (.accdb et .mdb)\nSuppression de tous les patients pour recommencer un import, après une sauvegarde\nLes PC approuvés se retrouvent seuls sur le même réseau\nMises à jour depuis l'application","schema":8,"taille":21953536,"sha256":"40de09ff8126c89394514d24f206b2018bf210f03030596f085f18c61237b68c"}
